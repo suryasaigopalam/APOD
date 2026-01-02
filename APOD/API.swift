@@ -19,7 +19,7 @@ struct API {
     }
     
  func fetchData(date: String) async -> APOD? {
-        let baseURL = "https://api.nasa.gov/planetary/apod?api_key=BTRc0jiwPBEbvaQAd7CjffQiNZkqf2jOrlaFFYdk&date="
+        let baseURL = "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&date="
      
      do {
          let url = URL(string: baseURL+date)
@@ -28,7 +28,7 @@ struct API {
          
          let APOD = try JSONDecoder().decode(APOD.self, from: data)
          return  APOD
-     } catch {
+     } catch  {
          
          return nil
      }

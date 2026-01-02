@@ -18,6 +18,7 @@ struct APOD: Codable {
     var media_type:String? = nil
     var service_version:String? = nil
     var url:String
+  
     
     
     

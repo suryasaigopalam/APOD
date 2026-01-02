@@ -44,7 +44,6 @@ struct APODSelection: View {
                         DatePicker("Select Date ", selection: $date, in: minDate...maxDate, displayedComponents: .date)
                             .padding(.top,50)
                             .padding()
-                          
                         
                         
                         
